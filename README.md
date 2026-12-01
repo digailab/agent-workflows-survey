@@ -16,44 +16,16 @@ Regina Zhang<sup>6</sup>, Bo Xiong<sup>7</sup>, Jiahong Liu<sup>8</sup>, Yong Zh
 
 <sup>*</sup>Equal contribution &nbsp;&nbsp; <sup>†</sup>Corresponding author
 
-⭐ If you find this survey helpful, please star this repository! ⭐
-
 </div>
 
 ---
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/outline-dark.svg"><img src="assets/readme/icons/outline-light.svg" width="35" align="top"></picture> Outline
 
-<div align="center">
+[Background](#background) · [Architecture](#architecture) · [Frameworks](#frameworks) · [Framework Comparison](#framework-comparison)<br>
+[Applications](#applications) · [Optimization](#optimization) · [Open Challenges](#open-challenges) · [Related Surveys](#related-surveys) · [Contributing](#contributing)
 
-<table>
-  <tr>
-    <td align="center">
-      ✦ &nbsp; EXPLORE SECTIONS &nbsp; ✦
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="#background">§&nbsp;Background</a>&nbsp;&nbsp;·
-      <a href="#architecture">§&nbsp;Architecture</a>&nbsp;&nbsp;·
-      <a href="#frameworks">§&nbsp;Frameworks</a>&nbsp;&nbsp;·
-      <a href="#framework-comparison">§&nbsp;Framework&nbsp;Comparison</a>
-      <br>
-      <a href="#applications">§&nbsp;Applications</a>&nbsp;&nbsp;·
-      <a href="#optimization">§&nbsp;Optimization</a>&nbsp;&nbsp;·
-      <a href="#open-challenges">§&nbsp;Open&nbsp;Challenges</a>
-    </td>
-  </tr>
-</table>
-
-<sub>
-<a href="#related-surveys">Related Surveys</a>&nbsp;&nbsp;·
-<a href="#contributing">Contributing</a>
-</sub>
-
-</div>
-
-<p align="center"><img src="assets/fig1.png" width="70%" alt="Organization of the survey"></p>
+[Paper overview figure](assets/fig1.png)
 
 ## <a id="related-surveys"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/related-surveys-dark.svg"><img src="assets/readme/icons/related-surveys-light.svg" width="35" align="top"></picture> Related Surveys
 
