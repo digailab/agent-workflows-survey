@@ -33,23 +33,6 @@ We connect three questions that are usually studied separately:
 |:---:|:---:|:---:|
 | How are agent workflows **structured**? | What software **supports building** them? | How can they be **optimized**? |
 
-
-
-
-## <a id="highlight"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/highlight-dark.svg"><img src="assets/readme/icons/highlight-light.svg" width="35" align="top"></picture> Highlight
-
-- **[A layered architecture.](#architecture)** We separate *agent execution*, *workflow orchestration*, and
-  *runtime coordination*, and combine them into a layered stack with governance across all layers.
-- **[A large framework comparison.](#framework-comparison)** We define **30 capability criteria** across **10 dimensions** and apply them to **32 frameworks and platforms** across four construction paradigms.
-- **[Application-driven design.](#applications)** We identify **five requirement dimensions** and **three workflow forms**
-  to guide workflow design, framework selection, and evaluation.
-- **[Optimization with costs in view.](#optimization)** We relate optimization methods to their objectives and the
-  workflow components they change, weighing reported gains against optimization and execution costs.
-- **[Open challenges.](#open-challenges)** We outline research questions in long-horizon reliability, scalable multi-agent collaboration, and execution across system boundaries.
-
-
-<p align="center"><img src="assets/fig1.png" width="70%" alt="Organization of the survey"></p>
-
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/outline-dark.svg"><img src="assets/readme/icons/outline-light.svg" width="35" align="top"></picture> Outline
 
 <div align="center">
@@ -80,6 +63,8 @@ We connect three questions that are usually studied separately:
 </sub>
 
 </div>
+
+<p align="center"><img src="assets/fig1.png" width="70%" alt="Organization of the survey"></p>
 
 ## <a id="related-surveys"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/related-surveys-dark.svg"><img src="assets/readme/icons/related-surveys-light.svg" width="35" align="top"></picture> Related Surveys
 
@@ -224,15 +209,18 @@ and $\Omega$ is the governance plane that spans all six layers.
 
 ## <a id="frameworks"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/frameworks-dark.svg"><img src="assets/readme/icons/frameworks-light.svg" width="35" align="top"></picture> Frameworks
 
-The 32 frameworks and platforms are grouped by how users primarily define a workflow. See [Framework Comparison](#framework-comparison) for their capability ratings.
+[Browse the 32 frameworks](#framework-index) · [View the capability matrix](#framework-comparison)
 
+### <a id="framework-index"></a>Construction Paradigms
+
+The 32 frameworks and platforms are grouped by how users primarily define a workflow.
 
 <div align="center">
   <img src="assets/fig4.png" width="80%" alt="Figure 4: Four construction paradigms">
   <p><em>Figure 4. Four construction paradigms for agent workflow frameworks.</em></p>
 </div>
 
-### Code-driven (11)
+#### Code-driven (11)
 
 Define workflows in code using APIs, control flow, or graphs.
 
@@ -248,7 +236,7 @@ Define workflows in code using APIs, control flow, or graphs.
 - **Microsoft Agent Framework** — [Docs](https://learn.microsoft.com/en-us/agent-framework/)
 - **OpenAI Swarm** — [GitHub](https://github.com/openai/swarm)
 
-### Configuration-driven (8)
+#### Configuration-driven (8)
 
 Declare workflow components and settings in configuration files, schemas, or domain-specific languages.
 
@@ -261,7 +249,7 @@ Declare workflow components and settings in configuration files, schemas, or dom
 - **Nemo Agent Toolkit** — [GitHub](https://github.com/NVIDIA/NeMo-Agent-Toolkit)
 - **DeerFlow** — [GitHub](https://github.com/bytedance/deer-flow) · [Website](https://deerflow.tech/)
 
-### Low-code (8)
+#### Low-code (8)
 
 Assemble workflows with visual editors, templates, and built-in connectors.
 
@@ -274,7 +262,7 @@ Assemble workflows with visual editors, templates, and built-in connectors.
 - **Relevance AI** — [Docs](https://relevanceai.com/docs/get-started/introduction)
 - **Google Opal** — [Docs](https://developers.google.com/opal)
 
-### Goal-driven (5)
+#### Goal-driven (5)
 
 Specify a goal and let the system plan and organize the workflow.
 
@@ -284,20 +272,26 @@ Specify a goal and let the system plan and organize the workflow.
 - **EvoAgentX** — [Paper](https://doi.org/10.18653/v1/2025.emnlp-demos.47) · [GitHub](https://github.com/ANative-Lab/EvoAgentX)
 - **BabyAGI** — [GitHub](https://github.com/yoheinakajima/babyagi)
 
-## <a id="framework-comparison"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/framework-comparison-dark.svg"><img src="assets/readme/icons/framework-comparison-light.svg" width="35" align="top"></picture> Framework Comparison
+### <a id="framework-comparison"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/framework-comparison-dark.svg"><img src="assets/readme/icons/framework-comparison-light.svg" width="35" align="top"></picture> Framework Comparison
 
 We rate **32 frameworks** on **30 criteria** across **10 dimensions** (960 ratings in total), using official
-documentation, source code, API references, and maintained examples.
+documentation, source code, API references, and maintained examples. The ratings reflect evidence reviewed through **October 8, 2026**.
 
+| Symbol | Rating | Meaning |
+| :---: | :--- | :--- |
+| ✓ | Full Support | An official, maintained mechanism satisfies the criterion without custom implementation. |
+| ○ | Partial Support | Official support is incomplete, restricted, experimental, or requires combining official components. |
+| ✗ | No Support | The review found no identifiable official support. |
+| ? | Unclear | The available evidence is insufficient or conflicting. |
 
 <div align="center">
   <img src="assets/tab3.png" width="70%" alt="Table 3: Capability support across frameworks">
-  <p><em>Table 3. Capability support across representative agent workflow frameworks.</em></p>
+  <p><em>Table 3. Capability support across representative agent workflow frameworks.</em> · <a href="assets/tab3.png">View full-size matrix</a></p>
 </div>
 
 
 
-### Key Findings
+#### Key Findings
 
 - **Building is better supported than checking.** Full Support reaches 79.2% in Deployment and Production
   and 69.8% in Workflow Modeling, but only 42.2% in Observability and Auditability and 35.9% in Evaluation and Testing.
