@@ -22,17 +22,6 @@ Regina Zhang<sup>6</sup>, Bo Xiong<sup>7</sup>, Jiahong Liu<sup>8</sup>, Yong Zh
 
 ---
 
-## <a id="about"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/about-dark.svg"><img src="assets/readme/icons/about-light.svg" width="35" align="top"></picture> About the Survey
-
-As LLM agents take on more complex tasks, how reliably they finish those tasks depends more and
-more on **workflow design**. This survey studies **agent workflows**, which we define as task processes that organize the activities of one or more LLM-based agents toward an intended outcome. We cover both predefined and adaptive workflows, with single or multiple agents.
-
-We connect three questions that are usually studied separately:
-
-| <a href="#architecture"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/architecture-dark.svg"><img src="assets/readme/icons/architecture-light.svg" width="20" align="top"></picture> Architecture</a> | <a href="#frameworks"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/frameworks-dark.svg"><img src="assets/readme/icons/frameworks-light.svg" width="20" align="top"></picture> Frameworks</a> | <a href="#optimization"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/optimization-dark.svg"><img src="assets/readme/icons/optimization-light.svg" width="20" align="top"></picture> Optimization</a> |
-|:---:|:---:|:---:|
-| How are agent workflows **structured**? | What software **supports building** them? | How can they be **optimized**? |
-
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/outline-dark.svg"><img src="assets/readme/icons/outline-light.svg" width="35" align="top"></picture> Outline
 
 <div align="center">
