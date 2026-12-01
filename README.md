@@ -250,16 +250,6 @@ documentation, source code, API references, and maintained examples. The ratings
   <p><em>Table 3. Capability support across representative agent workflow frameworks.</em> · <a href="assets/tab3.png">View full-size matrix</a></p>
 </div>
 
-
-
-#### Key Findings
-
-- **Building is better supported than checking.** Full Support reaches 79.2% in Deployment and Production
-  and 69.8% in Workflow Modeling, but only 42.2% in Observability and Auditability and 35.9% in Evaluation and Testing.
-- **Human control is uneven.** 25 frameworks fully support human input, 18 support pause and resume, but only 8 support human override.
-- **MCP is common; A2A is not.** 29 frameworks fully support tool invocation and 23 support MCP, while only 10 fully support A2A.
-- **Paradigms have different strengths.** Code-driven frameworks lead in modeling, orchestration, and agent abstraction; low-code frameworks lead in security, observability, and evaluation.
-
 <div align="center">
   <img src="assets/fig5.png" width="95%" alt="Figure 5: Distribution of support ratings by dimension">
   <p><em>Figure 5. Distribution of support ratings by capability dimension.</em></p>
