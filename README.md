@@ -44,22 +44,22 @@ Agent workflows build on a long history of organizing work.
 
 ### Workflow Orchestration
 
-- **Mixture-of-agents enhances large language model capabilities** — Wang et al., 2025 · ICLR · [Search](https://scholar.google.com/scholar?q=Mixture-of-agents%20enhances%20large%20language%20model%20capabilities)
-- **FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance** — Chen et al., 2024 · TMLR · [Search](https://scholar.google.com/scholar?q=FrugalGPT%3A%20How%20to%20Use%20Large%20Language%20Models%20While%20Reducing%20Cost%20and%20Improving%20Performance)
-- **AgentVerse: Facilitating multi-agent collaboration and exploring emergent behaviors** — Chen et al., 2024 · ICLR · [Search](https://scholar.google.com/scholar?q=AgentVerse%3A%20Facilitating%20multi-agent%20collaboration%20and%20exploring%20emergent%20behaviors)
-- **MetaGPT: Meta programming for a multi-agent collaborative framework** — Hong et al., 2024 · ICLR · [Search](https://scholar.google.com/scholar?q=MetaGPT%3A%20Meta%20programming%20for%20a%20multi-agent%20collaborative%20framework)
+- **Mixture-of-agents enhances large language model capabilities** — Wang et al., 2025 · ICLR · [Paper](https://proceedings.iclr.cc/paper_files/paper/2025/hash/5434be94e82c54327bb9dcaf7fca52b6-Abstract-Conference.html)
+- **FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance** — Chen et al., 2024 · TMLR · [Paper](https://lingjiaochen.com/papers/2024_FrugalGPT_TMLR.pdf)
+- **AgentVerse: Facilitating multi-agent collaboration and exploring emergent behaviors** — Chen et al., 2024 · ICLR · [Paper](https://proceedings.iclr.cc/paper_files/paper/2024/hash/578e65cdee35d00c708d4c64bce32971-Abstract-Conference.html)
+- **MetaGPT: Meta programming for a multi-agent collaborative framework** — Hong et al., 2024 · ICLR · [Paper](https://proceedings.iclr.cc/paper_files/paper/2024/hash/6507b115562bb0a305f1958ccc87355a-Abstract-Conference.html)
 - **Adaptive-RAG: Learning to adapt retrieval-augmented large language models through question complexity** — Jeong et al., 2024 · NAACL · [Paper](https://doi.org/10.18653/v1/2024.naacl-long.389)
-- **An LLM compiler for parallel function calling** — Kim et al., 2024 · ICML · [Search](https://scholar.google.com/scholar?q=An%20LLM%20compiler%20for%20parallel%20function%20calling)
+- **An LLM compiler for parallel function calling** — Kim et al., 2024 · ICML · [Paper](https://proceedings.mlr.press/v235/kim24y.html)
 - **ChatDev: Communicative agents for software development** — Qian et al., 2024 · ACL · [Paper](https://doi.org/10.18653/v1/2024.acl-long.810)
-- **AutoGen: Enabling next-gen LLM applications via multi-agent conversations** — Wu et al., 2024 · COLM · [Search](https://scholar.google.com/scholar?q=AutoGen%3A%20Enabling%20next-gen%20LLM%20applications%20via%20multi-agent%20conversations)
+- **AutoGen: Enabling next-gen LLM applications via multi-agent conversations** — Wu et al., 2024 · COLM · [Paper](https://www.microsoft.com/en-us/research/wp-content/uploads/2023/08/LLM_agent.pdf)
 - **CAMEL: Communicative agents for “mind” exploration of large language model society** — Li et al., 2023 · NeurIPS · [Paper](https://doi.org/10.52202/075280-2264)
 - **Capable language models can outgrow the benefits of collaboration** — Kim et al., 2026 · Nat. Mach. Intell. · [Paper](https://doi.org/10.1038/s42256-026-01268-y)
 - **Why do multi-agent LLM systems fail?** — Cemri et al., 2025 · NeurIPS · [Paper](https://doi.org/10.52202/085713-4082)
 
 ### Runtime Coordination
 
-- **ChatEval: Towards better LLM-based evaluators through multi-agent debate** — Chan et al., 2024 · ICLR · [Search](https://scholar.google.com/scholar?q=ChatEval%3A%20Towards%20better%20LLM-based%20evaluators%20through%20multi-agent%20debate)
-- **Improving factuality and reasoning in language models through multiagent debate** — Du et al., 2024 · ICML · [Search](https://scholar.google.com/scholar?q=Improving%20factuality%20and%20reasoning%20in%20language%20models%20through%20multiagent%20debate)
+- **ChatEval: Towards better LLM-based evaluators through multi-agent debate** — Chan et al., 2024 · ICLR · [Paper](https://proceedings.iclr.cc/paper_files/paper/2024/hash/25cc3adf8c85f7c70989cb8a97a691a7-Abstract-Conference.html)
+- **Improving factuality and reasoning in language models through multiagent debate** — Du et al., 2024 · ICML · [Paper](https://proceedings.mlr.press/v235/du24e.html)
 - **The Orchestration of Multi-Agent Systems: Architectures, Protocols, and Enterprise Adoption** — Adimulam et al., 2026 · arXiv · [Paper](https://arxiv.org/abs/2601.13671)
 - **Understanding agent scaling in LLM-based multi-agent systems via diversity** — Yang et al., 2026 · arXiv · [Paper](https://arxiv.org/abs/2602.03794)
 
@@ -83,7 +83,7 @@ Define workflows in code using APIs, control flow, or graphs.
 - **OpenAI Agents SDK** — [GitHub](https://github.com/openai/openai-agents-python)
 - **Google ADK** — [GitHub](https://github.com/google/adk-python)
 - **Microsoft Semantic Kernel** — [GitHub](https://github.com/microsoft/semantic-kernel)
-- **AutoGen** — [Paper](https://arxiv.org/abs/2308.08155) · [GitHub](https://github.com/microsoft/autogen)
+- **AutoGen** — [Paper](https://www.microsoft.com/en-us/research/wp-content/uploads/2023/08/LLM_agent.pdf) · [GitHub](https://github.com/microsoft/autogen)
 - **LangChain** — [GitHub](https://github.com/langchain-ai/langchain)
 - **LangGraph** — [GitHub](https://github.com/langchain-ai/langgraph)
 - **Agno** — [GitHub](https://github.com/agno-agi/agno)
@@ -207,11 +207,11 @@ Table 5 maps representative methods to the workflow components they change. Its 
 
 #### Feedback-guided search
 
-- **Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents** — Zhang et al., 2026 · ICLR · [Search](https://scholar.google.com/scholar?q=Darwin%20G%C3%B6del%20Machine%3A%20Open-Ended%20Evolution%20of%20Self-Improving%20Agents)
-- **AgentSquare: Automatic LLM Agent Search in Modular Design Space** — Shang et al., 2025 · ICLR · [Search](https://scholar.google.com/scholar?q=AgentSquare%3A%20Automatic%20LLM%20Agent%20Search%20in%20Modular%20Design%20Space)
+- **Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents** — Zhang et al., 2026 · ICLR · [Paper](https://proceedings.iclr.cc/paper_files/paper/2026/hash/aa5f5e6eb6f613ec412f1d948dfa21a5-Abstract-Conference.html)
+- **AgentSquare: Automatic LLM Agent Search in Modular Design Space** — Shang et al., 2025 · ICLR · [Paper](https://proceedings.iclr.cc/paper_files/paper/2025/hash/0ae94013da7cd459402fd77874e09ee3-Abstract-Conference.html)
 - **ScoreFlow: Mastering LLM Agent Workflows via Score-based Preference Optimization** — Wang et al., 2025 · arXiv · [Paper](https://arxiv.org/abs/2502.04306)
-- **Cut the Crap: An Economical Communication Pipeline for LLM-based Multi-Agent Systems** — Zhang et al., 2025 · ICLR · [Search](https://scholar.google.com/scholar?q=Cut%20the%20Crap%3A%20An%20Economical%20Communication%20Pipeline%20for%20LLM-based%20Multi-Agent%20Systems)
-- **AFlow: Automating Agentic Workflow Generation** — Zhang et al., 2025 · ICLR · [Search](https://scholar.google.com/scholar?q=AFlow%3A%20Automating%20Agentic%20Workflow%20Generation)
+- **Cut the Crap: An Economical Communication Pipeline for LLM-based Multi-Agent Systems** — Zhang et al., 2025 · ICLR · [Paper](https://proceedings.iclr.cc/paper_files/paper/2025/hash/bbc461518c59a2a8d64e70e2c38c4a0e-Abstract-Conference.html)
+- **AFlow: Automating Agentic Workflow Generation** — Zhang et al., 2025 · ICLR · [Paper](https://proceedings.iclr.cc/paper_files/paper/2025/hash/5492ecbce4439401798dcd2c90be94cd-Abstract-Conference.html)
 
 #### Selection and routing
 
@@ -220,21 +220,21 @@ Table 5 maps representative methods to the workflow components they change. Its 
 - **NeuralFSM: Adaptive Multi-Agent Coordination via Learning Finite-State Execution Policy** — Wang et al., 2026 · ACL · [Paper](https://doi.org/10.18653/v1/2026.acl-long.1543)
 - **AgentDropoutV2: Optimizing Information Flow in Multi-Agent Systems via Test-Time Rectify-or-Reject Pruning** — Wang et al., 2026 · arXiv · [Paper](https://arxiv.org/abs/2602.23258v2)
 - **MasRouter: Learning to route LLMs for multi-agent systems** — Yue et al., 2025 · ACL · [Paper](https://doi.org/10.18653/v1/2025.acl-long.757)
-- **Multi-agent Architecture Search via Agentic Supernet** — Zhang et al., 2025 · ICML · [Search](https://scholar.google.com/scholar?q=Multi-agent%20Architecture%20Search%20via%20Agentic%20Supernet)
+- **Multi-agent Architecture Search via Agentic Supernet** — Zhang et al., 2025 · ICML · [Paper](https://proceedings.mlr.press/v267/zhang25bi.html)
 - **EcoAct: Economic Agent Determines When to Register What Action** — Zhang et al., 2024 · arXiv · [Paper](https://arxiv.org/abs/2411.01643v1)
 
 #### Experience and context updates
 
-- **Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models** — Zhang et al., 2026 · ICLR · [Search](https://scholar.google.com/scholar?q=Agentic%20Context%20Engineering%3A%20Evolving%20Contexts%20for%20Self-Improving%20Language%20Models)
-- **Agent Workflow Memory** — Wang et al., 2025 · ICML · [Search](https://scholar.google.com/scholar?q=Agent%20Workflow%20Memory)
+- **Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models** — Zhang et al., 2026 · ICLR · [Paper](https://proceedings.iclr.cc/paper_files/paper/2026/hash/8a94ff6f922d995d7d3f4ebf4143e442-Abstract-Conference.html)
+- **Agent Workflow Memory** — Wang et al., 2025 · ICML · [Paper](https://proceedings.mlr.press/v267/wang25bx.html)
 - **Reflexion: Language Agents with Verbal Reinforcement Learning** — Shinn et al., 2023 · NeurIPS · [Paper](https://doi.org/10.52202/075280-0377)
 
 #### Planning and scheduling
 
-- **Agentix: An Efficient Serving Engine for LLM Agents as General Programs** — Luo et al., 2026 · NSDI · [Search](https://scholar.google.com/scholar?q=Agentix%3A%20An%20Efficient%20Serving%20Engine%20for%20LLM%20Agents%20as%20General%20Programs)
-- **An LLM compiler for parallel function calling** — Kim et al., 2024 · ICML · [Search](https://scholar.google.com/scholar?q=An%20LLM%20compiler%20for%20parallel%20function%20calling)
+- **Agentix: An Efficient Serving Engine for LLM Agents as General Programs** — Luo et al., 2026 · NSDI · [Paper](https://www.usenix.org/conference/nsdi26/presentation/luo)
+- **An LLM compiler for parallel function calling** — Kim et al., 2024 · ICML · [Paper](https://proceedings.mlr.press/v235/kim24y.html)
 - **ADaPT: As-Needed Decomposition and Planning with Language Models** — Prasad et al., 2024 · Findings-NAACL · [Paper](https://doi.org/10.18653/v1/2024.findings-naacl.264)
-- **Language Agent Tree Search Unifies Reasoning, Acting, and Planning in Language Models** — Zhou et al., 2024 · ICML · [Search](https://scholar.google.com/scholar?q=Language%20Agent%20Tree%20Search%20Unifies%20Reasoning%2C%20Acting%2C%20and%20Planning%20in%20Language%20Models)
+- **Language Agent Tree Search Unifies Reasoning, Acting, and Planning in Language Models** — Zhou et al., 2024 · ICML · [Paper](https://proceedings.mlr.press/v235/zhou24r.html)
 
 
 ---
