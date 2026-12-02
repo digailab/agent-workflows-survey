@@ -20,6 +20,15 @@ Regina Zhang<sup>6</sup>, Bo Xiong<sup>7</sup>, Jiahong Liu<sup>8</sup>, Yong Zh
 
 ---
 
+## <a id="introduction"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/outline-dark.svg"><img src="assets/readme/icons/outline-light.svg" width="35" align="top"></picture> Introduction
+
+<div align="center">
+  <img src="assets/fig1.png" width="80%" alt="Survey outline tree showing the paper's sections and representative works">
+  <p><em>Figure 1. Organization of the survey.</em> · <a href="assets/fig1.png">View full-size figure</a></p>
+</div>
+
+---
+
 ## <a id="background"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/background-dark.svg"><img src="assets/readme/icons/background-light.svg" width="35" align="top"></picture> Background: Workflow Paradigms
 
 Agent workflows build on a long history of organizing work.
