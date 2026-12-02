@@ -16,6 +16,8 @@ Regina Zhang<sup>6</sup>, Bo Xiong<sup>7</sup>, Jiahong Liu<sup>8</sup>, Yong Zh
 
 <sup>*</sup>Equal contribution &nbsp;&nbsp; <sup>†</sup>Corresponding author
 
+[**Preprint (PDF)**](preprint/agent-workflows-survey.pdf)
+
 </div>
 
 ---
