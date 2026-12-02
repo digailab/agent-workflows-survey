@@ -20,15 +20,6 @@ Regina Zhang<sup>6</sup>, Bo Xiong<sup>7</sup>, Jiahong Liu<sup>8</sup>, Yong Zh
 
 ---
 
-## <a id="related-surveys"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/related-surveys-dark.svg"><img src="assets/readme/icons/related-surveys-light.svg" width="35" align="top"></picture> Related Surveys
-
-<div align="center">
-  <img src="assets/tab1.png" width="80%" alt="Table 1: Comparison of related surveys">
-  <p><em>Table 1. Comparison of related surveys.</em></p>
-</div>
-
----
-
 ## <a id="background"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/background-dark.svg"><img src="assets/readme/icons/background-light.svg" width="35" align="top"></picture> Background: Workflow Paradigms
 
 Agent workflows build on a long history of organizing work.
@@ -236,6 +227,43 @@ Table 5 maps representative methods to the workflow components they change. Its 
 - **ADaPT: As-Needed Decomposition and Planning with Language Models** — Prasad et al., 2024 · Findings-NAACL · [Paper](https://doi.org/10.18653/v1/2024.findings-naacl.264)
 - **Language Agent Tree Search Unifies Reasoning, Acting, and Planning in Language Models** — Zhou et al., 2024 · ICML · [Paper](https://proceedings.mlr.press/v235/zhou24r.html)
 
+
+---
+
+## <a id="related-surveys"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/related-surveys-dark.svg"><img src="assets/readme/icons/related-surveys-light.svg" width="35" align="top"></picture> Related Surveys
+
+<div align="center">
+  <img src="assets/tab1.png" width="80%" alt="Table 1: Comparison of related surveys">
+  <p><em>Table 1. Comparison of related surveys.</em></p>
+</div>
+
+### 2026
+
+- **Agentic Artificial Intelligence (AI): Architectures, Taxonomies, and Evaluation of Large Language Model Agents** — Arunkumar et al., 2026 · arXiv · [Paper](https://arxiv.org/abs/2601.12560)
+- **A survey on the optimization of large language model-based agents** — Du et al., 2026 · CSUR · [Paper](https://doi.org/10.1145/3789261)
+- **From Question Answering to Task Completion: A Survey on Agent System and Harness Design** — Guo et al., 2026 · Preprints.org · [Paper](https://doi.org/10.20944/preprints202606.1312.v1)
+- **Agent Harness for Large Language Model Agents: A Survey** — Meng et al., 2026 · Preprints.org · [Paper](https://doi.org/10.20944/preprints202604.0428.v3)
+- **Code as Agent Harness** — Ning et al., 2026 · arXiv · [Paper](https://arxiv.org/abs/2605.18747)
+- **Self-Improvements in Modern Agentic Systems: A Survey** — Ren et al., 2026 · arXiv · [Paper](https://arxiv.org/abs/2607.13104)
+- **From Static Templates to Dynamic Runtime Graphs: A Survey of Workflow Optimization for LLM Agents** — Yue et al., 2026 · Findings-EMNLP · [Paper](https://aclanthology.org/2026.findings-emnlp.1393/)
+- **Co-Evolution in Agentic Systems: Toward Self-Directed Evolution Beyond Human Design** — Zong et al., 2026 · arXiv · [Paper](https://arxiv.org/abs/2608.10299)
+
+### 2025
+
+- **Agentic AI Frameworks: Architectures, Protocols, and Design Challenges** — Derouiche et al., 2025 · arXiv · [Paper](https://arxiv.org/abs/2508.10146)
+- **A survey of agent interoperability protocols: MCP, ACP, A2A, and ANP** — Ehtesham et al., 2025 · arXiv · [Paper](https://arxiv.org/abs/2505.02279)
+- **A Review of Prominent Paradigms for LLM-Based Agents: Tool Use, Planning (Including RAG), and Feedback Learning** — Li, 2025 · COLING · [Paper](https://aclanthology.org/2025.coling-main.652/)
+- **Multi-Agent Collaboration Mechanisms: A Survey of LLMs** — Tran et al., 2025 · arXiv · [Paper](https://arxiv.org/abs/2501.06322)
+- **A survey on AgentOps: Categorization, challenges, and future directions** — Wang et al., 2025 · arXiv · [Paper](https://arxiv.org/abs/2508.02121)
+- **The rise and potential of large language model based agents: A survey** — Xi et al., 2025 · Sci China Inf Sci · [Paper](https://doi.org/10.1007/s11432-024-4222-0)
+- **A Survey on Agent Workflow – Status and Future** — Yu et al., 2025 · ICAIBD · [Paper](https://doi.org/10.1109/ICAIBD64986.2025.11082076)
+
+### 2024
+
+- **A Survey on LLM-Based Multi-Agent System: Recent Advances and New Frontiers in Application** — Chen et al., 2024 · arXiv · [Paper](https://arxiv.org/abs/2412.17481)
+- **Large language model based multi-agents: A survey of progress and challenges** — Guo et al., 2024 · IJCAI · [Paper](https://doi.org/10.24963/ijcai.2024/890)
+- **A Survey on LLM-Based Multi-Agent Systems: Workflow, Infrastructure, and Challenges** — Li et al., 2024 · Vicinagearth · [Paper](https://doi.org/10.1007/s44336-024-00009-2)
+- **A survey on large language model based autonomous agents** — Wang et al., 2024 · Front. Comput. Sci. · [Paper](https://doi.org/10.1007/s11704-024-40231-1)
 
 ---
 
