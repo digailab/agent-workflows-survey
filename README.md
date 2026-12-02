@@ -20,9 +20,13 @@ Regina Zhang<sup>6</sup>, Bo Xiong<sup>7</sup>, Jiahong Liu<sup>8</sup>, Yong Zh
 
 ---
 
-## <a id="introduction"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/outline-dark.svg"><img src="assets/readme/icons/outline-light.svg" width="35" align="top"></picture> Introduction
+## <a id="abstract"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/about-dark.svg"><img src="assets/readme/icons/about-light.svg" width="35" align="top"></picture> Abstract
 
-This survey examines how one or more large language model agents carry out tasks in predefined and adaptive workflows. It covers agent execution, orchestration, and runtime coordination, compares 32 frameworks and platforms across 30 criteria, and reviews how application requirements shape workflow design, evaluation, and optimization.
+As large language model agents tackle increasingly complex tasks, reliable execution depends on workflow design. This survey examines predefined and adaptive workflows involving one or more agents. A layered analytical model distinguishes agent execution, workflow orchestration, and runtime coordination. The survey compares the documented capabilities of 32 frameworks and platforms against 30 criteria. The analysis links application requirements to workflow design, framework selection, and evaluation. Optimization methods are examined in terms of their objectives, targets, applicability, and costs. The synthesis identifies open challenges and future research directions in long-horizon reliability, scalable multi-agent collaboration, and execution across system boundaries.
+
+---
+
+## <a id="introduction"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/outline-dark.svg"><img src="assets/readme/icons/outline-light.svg" width="35" align="top"></picture> Introduction
 
 <div align="center">
   <img src="assets/fig1.png" width="80%" alt="Survey outline tree showing the paper's sections and representative works">
@@ -43,6 +47,16 @@ Agent workflows build on a long history of organizing work.
 ---
 
 ## <a id="architecture"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/architecture-dark.svg"><img src="assets/readme/icons/architecture-light.svg" width="35" align="top"></picture> Architecture
+
+<div align="center">
+  <img src="assets/fig3.png" width="80%" alt="Figure 3. Layered architecture of an agent workflow">
+  <p><em>Figure 3. Layered architecture of an agent workflow.</em></p>
+</div>
+
+<div align="center">
+  <img src="assets/tab2.png" width="80%" alt="Table 2. Representative workflow orchestration patterns and runtime coordination mechanisms">
+  <p><em>Table 2. Representative workflow orchestration patterns and runtime coordination mechanisms.</em></p>
+</div>
 
 ### Workflow Orchestration
 
