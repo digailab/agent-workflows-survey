@@ -20,50 +20,12 @@ Regina Zhang<sup>6</sup>, Bo Xiong<sup>7</sup>, Jiahong Liu<sup>8</sup>, Yong Zh
 
 ---
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/outline-dark.svg"><img src="assets/readme/icons/outline-light.svg" width="35" align="top"></picture> Outline
-
-[Background](#background) · [Architecture](#architecture) · [Frameworks](#frameworks) · [Framework Comparison](#framework-comparison)<br>
-[Applications](#applications) · [Optimization](#optimization) · [Open Challenges](#open-challenges) · [Related Surveys](#related-surveys) · [Contributing](#contributing)
-
-[Paper overview figure](assets/fig1.png)
-
 ## <a id="related-surveys"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/related-surveys-dark.svg"><img src="assets/readme/icons/related-surveys-light.svg" width="35" align="top"></picture> Related Surveys
-
-How our scope compares with existing surveys on agents, multi-agent systems, and workflows.
 
 <div align="center">
   <img src="assets/tab1.png" width="80%" alt="Table 1: Comparison of related surveys">
   <p><em>Table 1. Comparison of related surveys.</em></p>
 </div>
-
-### 2026
-
-- **Agentic Artificial Intelligence (AI): Architectures, Taxonomies, and Evaluation of Large Language Model Agents** — Arunkumar et al., 2026 · arXiv · [Paper](https://arxiv.org/abs/2601.12560)
-- **A survey on the optimization of large language model-based agents** — Du et al., 2026 · CSUR · [Paper](https://doi.org/10.1145/3789261)
-- **From Question Answering to Task Completion: A Survey on Agent System and Harness Design** — Guo et al., 2026 · Preprints.org · [Paper](https://doi.org/10.20944/preprints202606.1312.v1)
-- **Agent Harness for Large Language Model Agents: A Survey** — Meng et al., 2026 · Preprints.org · [Paper](https://doi.org/10.20944/preprints202604.0428.v3)
-- **Code as Agent Harness** — Ning et al., 2026 · arXiv · [Paper](https://arxiv.org/abs/2605.18747)
-- **Self-Improvements in Modern Agentic Systems: A Survey** — Ren et al., 2026 · arXiv · [Paper](https://arxiv.org/abs/2607.13104)
-- **From Static Templates to Dynamic Runtime Graphs: A Survey of Workflow Optimization for LLM Agents** — Yue et al., 2026 · Findings-EMNLP · [Paper](https://aclanthology.org/2026.findings-emnlp.1393/)
-- **Co-Evolution in Agentic Systems: Toward Self-Directed Evolution Beyond Human Design** — Zong et al., 2026 · arXiv · [Paper](https://arxiv.org/abs/2608.10299)
-
-### 2025
-
-- **Agentic AI Frameworks: Architectures, Protocols, and Design Challenges** — Derouiche et al., 2025 · arXiv · [Paper](https://arxiv.org/abs/2508.10146)
-- **A survey of agent interoperability protocols: MCP, ACP, A2A, and ANP** — Ehtesham et al., 2025 · arXiv · [Paper](https://arxiv.org/abs/2505.02279)
-- **A Review of Prominent Paradigms for LLM-Based Agents: Tool Use, Planning (Including RAG), and Feedback Learning** — Li, 2025 · COLING · [Paper](https://aclanthology.org/2025.coling-main.652/)
-- **Multi-Agent Collaboration Mechanisms: A Survey of LLMs** — Tran et al., 2025 · arXiv · [Paper](https://arxiv.org/abs/2501.06322)
-- **A survey on AgentOps: Categorization, challenges, and future directions** — Wang et al., 2025 · arXiv · [Paper](https://arxiv.org/abs/2508.02121)
-- **The rise and potential of large language model based agents: A survey** — Xi et al., 2025 · Sci China Inf Sci · [Paper](https://doi.org/10.1007/s11432-024-4222-0)
-- **A Survey on Agent Workflow – Status and Future** — Yu et al., 2025 · ICAIBD · [Paper](https://doi.org/10.1109/ICAIBD64986.2025.11082076)
-
-### 2024
-
-- **A Survey on LLM-Based Multi-Agent System: Recent Advances and New Frontiers in Application** — Chen et al., 2024 · arXiv · [Paper](https://arxiv.org/abs/2412.17481)
-- **Large language model based multi-agents: A survey of progress and challenges** — Guo et al., 2024 · IJCAI · [Paper](https://doi.org/10.24963/ijcai.2024/890)
-- **A Survey on LLM-Based Multi-Agent Systems: Workflow, Infrastructure, and Challenges** — Li et al., 2024 · Vicinagearth · [Paper](https://doi.org/10.1007/s44336-024-00009-2)
-- **A survey on large language model based autonomous agents** — Wang et al., 2024 · Front. Comput. Sci. · [Paper](https://doi.org/10.1007/s11704-024-40231-1)
-
 
 ---
 
@@ -80,33 +42,8 @@ Agent workflows build on a long history of organizing work.
 
 ## <a id="architecture"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/architecture-dark.svg"><img src="assets/readme/icons/architecture-light.svg" width="35" align="top"></picture> Architecture
 
-We represent this architecture as the following analytical abstraction, independent of any specific implementation:
-
-$$
-\mathcal{W} := \left\langle g, \mathcal{A}, \mathcal{O}, \mathcal{C}, \mathcal{R}, \Omega \right\rangle.
-$$
-
-Here $g$ is the task specification, $\mathcal{A}$ the set of agents, $\mathcal{O}$ the orchestration structure,
-$\mathcal{C}$ the runtime coordination mechanisms, $\mathcal{R}$ the external resources,
-and $\Omega$ the governance context.
-
-### Agent Execution
-
-The stateful loop through which an agent acts, observes feedback, and updates its context and memory.
-
-- **Self-refine: Iterative refinement with self-feedback** — Madaan et al., 2023 · NeurIPS · [Paper](https://doi.org/10.52202/075280-2019)
-- **Reflexion: Language Agents with Verbal Reinforcement Learning** — Shinn et al., 2023 · NeurIPS · [Paper](https://doi.org/10.52202/075280-0377)
-- **Retrieval-augmented generation for knowledge-intensive NLP tasks** — Lewis et al., 2020 · NeurIPS · [Search](https://scholar.google.com/scholar?q=Retrieval-augmented%20generation%20for%20knowledge-intensive%20NLP%20tasks)
-- **OpenAI Agents SDK** — OpenAI, 2026 · Docs · [Resource](https://openai.github.io/openai-agents-python/)
-- **Sessions** — OpenAI · Docs · [Resource](https://openai.github.io/openai-agents-python/sessions/)
-- **ReAct: Synergizing Reasoning and Acting in Language Models** — Yao et al., 2023 · ICLR · [Search](https://scholar.google.com/scholar?q=ReAct%3A%20Synergizing%20Reasoning%20and%20Acting%20in%20Language%20Models)
-- **Unrolling the Codex Agent Loop** — Bolin, 2026 · Blog · [Resource](https://openai.com/index/unrolling-the-codex-agent-loop/)
-
 ### Workflow Orchestration
 
-How execution units are arranged, along three dimensions: *control-flow structure*, *agent topology*, and *structural commitment and adaptation*.
-
-- **Building effective agents** — Anthropic, 2024 · Blog · [Resource](https://www.anthropic.com/engineering/building-effective-agents)
 - **Mixture-of-agents enhances large language model capabilities** — Wang et al., 2025 · ICLR · [Search](https://scholar.google.com/scholar?q=Mixture-of-agents%20enhances%20large%20language%20model%20capabilities)
 - **FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance** — Chen et al., 2024 · TMLR · [Search](https://scholar.google.com/scholar?q=FrugalGPT%3A%20How%20to%20Use%20Large%20Language%20Models%20While%20Reducing%20Cost%20and%20Improving%20Performance)
 - **AgentVerse: Facilitating multi-agent collaboration and exploring emergent behaviors** — Chen et al., 2024 · ICLR · [Search](https://scholar.google.com/scholar?q=AgentVerse%3A%20Facilitating%20multi-agent%20collaboration%20and%20exploring%20emergent%20behaviors)
@@ -116,61 +53,19 @@ How execution units are arranged, along three dimensions: *control-flow structur
 - **ChatDev: Communicative agents for software development** — Qian et al., 2024 · ACL · [Paper](https://doi.org/10.18653/v1/2024.acl-long.810)
 - **AutoGen: Enabling next-gen LLM applications via multi-agent conversations** — Wu et al., 2024 · COLM · [Search](https://scholar.google.com/scholar?q=AutoGen%3A%20Enabling%20next-gen%20LLM%20applications%20via%20multi-agent%20conversations)
 - **CAMEL: Communicative agents for “mind” exploration of large language model society** — Li et al., 2023 · NeurIPS · [Paper](https://doi.org/10.52202/075280-2264)
-- **Agent Orchestration** — OpenAI · Docs · [Resource](https://openai.github.io/openai-agents-python/multi_agent/)
 - **Capable language models can outgrow the benefits of collaboration** — Kim et al., 2026 · Nat. Mach. Intell. · [Paper](https://doi.org/10.1038/s42256-026-01268-y)
 - **Why do multi-agent LLM systems fail?** — Cemri et al., 2025 · NeurIPS · [Paper](https://doi.org/10.52202/085713-4082)
+
 ### Runtime Coordination
-
-How shared state and progress stay consistent while the workflow runs.
-
-<div align="center">
-  <img src="assets/tab2.png" width="80%" alt="Table 2. Representative workflow orchestration patterns and runtime coordination mechanisms.">
-  <p><em>Table 2. Representative workflow orchestration patterns and runtime coordination mechanisms.</em></p>
-</div>
 
 - **ChatEval: Towards better LLM-based evaluators through multi-agent debate** — Chan et al., 2024 · ICLR · [Search](https://scholar.google.com/scholar?q=ChatEval%3A%20Towards%20better%20LLM-based%20evaluators%20through%20multi-agent%20debate)
 - **Improving factuality and reasoning in language models through multiagent debate** — Du et al., 2024 · ICML · [Search](https://scholar.google.com/scholar?q=Improving%20factuality%20and%20reasoning%20in%20language%20models%20through%20multiagent%20debate)
-- **Handoffs** — OpenAI · Docs · [Resource](https://openai.github.io/openai-agents-python/handoffs/)
 - **The Orchestration of Multi-Agent Systems: Architectures, Protocols, and Enterprise Adoption** — Adimulam et al., 2026 · arXiv · [Paper](https://arxiv.org/abs/2601.13671)
 - **Understanding agent scaling in LLM-based multi-agent systems via diversity** — Yang et al., 2026 · arXiv · [Paper](https://arxiv.org/abs/2602.03794)
-- **New tools for building agents** — OpenAI, 2025 · Blog · [Resource](https://openai.com/index/new-tools-for-building-agents/)
 
-### The Layered Stack and Governance
-
-We organize these components into a layered stack, with governance as a plane that crosses all layers:
-
-$$
-\mathcal{S} = \langle L_0, L_1, L_2, L_3, L_4, L_5;\ \Omega \rangle,
-$$
-
-where $L_0$ is Access, $L_1$ Task, $L_2$ Orchestration, $L_3$ Coordination, $L_4$ Agent, and $L_5$ Resource,
-and $\Omega$ is the governance plane that spans all six layers.
-
-
-<div align="center">
-  <img src="assets/fig3.png" width="80%" alt="Figure 3: Layered architecture of an agent workflow">
-  <p><em>Figure 3. Layered architecture of an agent workflow.</em></p>
-</div>
-
-- **HuggingGPT: Solving AI tasks with ChatGPT and its friends in Hugging Face** — Shen et al., 2023 · NeurIPS · [Paper](https://doi.org/10.52202/075280-1657)
-- **Agent2Agent (A2A) protocol** — The Linux Foundation, 2026 · Docs · [Resource](https://a2a-protocol.org/latest/)
-- **Guardrails** — OpenAI · Docs · [Resource](https://openai.github.io/openai-agents-python/guardrails/)
-- **Tracing** — OpenAI · Docs · [Resource](https://openai.github.io/openai-agents-python/tracing/)
-- **The Agent Operating System (AOS): A Reference Operating Architecture for Distributed Agentic Systems** — Sharma et al., 2026 · arXiv · [Paper](https://arxiv.org/abs/2608.03214)
-- **LATTICE: A governance-first architecture for authorized autonomous AI operations** — Calboreanu, 2026 · Front. Artif. Intell. · [Paper](https://doi.org/10.3389/frai.2026.1800407)
-- **Governed Agentic AI for Software Platforms: A Reference Architecture for Safe Autonomy at Scale** — Karuppuchamy, 2026 · SoutheastCon · [Paper](https://doi.org/10.1109/SoutheastCon63549.2026.11475963)
-- **Magentic-UI: Towards Human-in-the-loop Agentic Systems** — Mozannar et al., 2025 · arXiv · [Paper](https://arxiv.org/abs/2507.22358)
-- **Specification (2025-11-25)** — Model Context Protocol, 2025 · Docs · [Resource](https://modelcontextprotocol.io/specification/2025-11-25)
-- **AgentScope: A Flexible yet Robust Multi-Agent Platform** — Gao et al., 2024 · arXiv · [Paper](https://arxiv.org/abs/2402.14034)
-- **Voyager: An open-ended embodied agent with large language models** — Wang et al., 2024 · TMLR · [Search](https://scholar.google.com/scholar?q=Voyager%3A%20An%20open-ended%20embodied%20agent%20with%20large%20language%20models)
-- **AgentBench: Evaluating LLMs as agents** — Liu et al., 2024 · ICLR · [Search](https://scholar.google.com/scholar?q=AgentBench%3A%20Evaluating%20LLMs%20as%20agents)
-- **AgentDojo: A dynamic environment to evaluate prompt injection attacks and defenses for LLM agents** — Debenedetti et al., 2024 · NeurIPS · [Paper](https://doi.org/10.52202/079017-2636)
-- **Toolformer: Language models can teach themselves to use tools** — Schick et al., 2023 · NeurIPS · [Paper](https://doi.org/10.52202/075280-2997)
 ---
 
 ## <a id="frameworks"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/frameworks-dark.svg"><img src="assets/readme/icons/frameworks-light.svg" width="35" align="top"></picture> Frameworks
-
-[Browse the 32 frameworks](#framework-index) · [View the capability matrix](#framework-comparison)
 
 ### <a id="framework-index"></a>Construction Paradigms
 
@@ -300,7 +195,7 @@ and **how** (methods).
 
 
 Each metric above serves one of the five requirement dimensions introduced in [Applications](#applications).
-Table 5 turns from *what* to *how*: it maps representative methods to the workflow components they change, using the notation from [Architecture](#architecture), where $\mathcal{O}$ is the orchestration structure, $\mathcal{A}$ the agents, $\mathcal{C}$ runtime coordination, and $\mathcal{R}$ external resources.
+Table 5 maps representative methods to the workflow components they change. Its notation uses $\mathcal{O}$ for orchestration structure, $\mathcal{A}$ for agents, $\mathcal{C}$ for runtime coordination, and $\mathcal{R}$ for external resources.
 
 
 <div align="center">
