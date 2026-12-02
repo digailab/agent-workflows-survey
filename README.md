@@ -22,6 +22,8 @@ Regina Zhang<sup>6</sup>, Bo Xiong<sup>7</sup>, Jiahong Liu<sup>8</sup>, Yong Zh
 
 ## <a id="introduction"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/outline-dark.svg"><img src="assets/readme/icons/outline-light.svg" width="35" align="top"></picture> Introduction
 
+This survey examines how one or more large language model agents carry out tasks in predefined and adaptive workflows. It covers agent execution, orchestration, and runtime coordination, compares 32 frameworks and platforms across 30 criteria, and reviews how application requirements shape workflow design, evaluation, and optimization.
+
 <div align="center">
   <img src="assets/fig1.png" width="80%" alt="Survey outline tree showing the paper's sections and representative works">
   <p><em>Figure 1. Organization of the survey.</em> · <a href="assets/fig1.png">View full-size figure</a></p>
