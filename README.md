@@ -239,16 +239,6 @@ Table 5 maps representative methods to the workflow components they change. Its 
 
 ---
 
-## <a id="open-challenges"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/open-challenges-dark.svg"><img src="assets/readme/icons/open-challenges-light.svg" width="35" align="top"></picture> Open Challenges
-
-| Challenge | Open problems |
-| :--- | :--- |
-| **Reliability over long-horizon execution** | Long-horizon state reliability · Completion verification and recovery · Temporal validity |
-| **Scalable multi-agent collaboration** | Coordination costs at scale · Shared state management · Scalable monitoring |
-| **Workflow execution across system boundaries** | Semantic interoperability · Authorization across delegation · Traceability across systems |
-
----
-
 ## <a id="contributing"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/contributing-dark.svg"><img src="assets/readme/icons/contributing-light.svg" width="35" align="top"></picture> Contributing
 
 Missed a paper or framework? Please open an issue or a pull request. We are happy to add it!
