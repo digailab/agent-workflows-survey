@@ -16,7 +16,7 @@ Regina Zhang<sup>6</sup>, Bo Xiong<sup>7</sup>, Jiahong Liu<sup>8</sup>, Yong Zh
 
 <sup>*</sup>Equal contribution &nbsp;&nbsp; <sup>†</sup>Corresponding author
 
-[**Preprint (PDF)**](preprint/agent-workflows-survey.pdf)
+[**Preprint (arXiv:2612.03811)**](https://arxiv.org/abs/2612.03811)
 
 </div>
 
@@ -297,3 +297,22 @@ Table 5 maps representative methods to the workflow components they change. Its 
 ## <a id="contributing"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/contributing-dark.svg"><img src="assets/readme/icons/contributing-light.svg" width="35" align="top"></picture> Contributing
 
 Missed a paper or framework? Please open an issue or a pull request. We are happy to add it!
+
+---
+
+## Citation
+
+```bibtex
+@misc{cheng2026agentworkflowsarchitectureframeworks,
+  title = {Agent Workflows: Architecture, Frameworks, and Optimization},
+  author = {Yuyang Cheng and Yijin Wang and Changwei Peng and
+            Jindong Li and Chenwei Xu and Shang Sun and Jiacheng Xian and
+            Regina Zhang and Bo Xiong and Jiahong Liu and Yong Zhao and
+            Menglin Yang and Irwin King},
+  year = {2026},
+  eprint = {2612.03811},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.MA},
+  url = {https://arxiv.org/abs/2612.03811},
+}
+```
